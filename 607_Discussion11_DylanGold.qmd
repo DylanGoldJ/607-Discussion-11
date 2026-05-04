@@ -1,0 +1,18 @@
+---
+title: "607_Discussion11_DylanGold"
+format: html
+editor: visual
+---
+
+I analyzing the commercial recommender of Amazon. I shop using Amazon the most out of all online shopping. I was also curious about how they recommened items which I was able to get a better idea of through: \
+Greg Linden, Brent Smith, and Jeremy York (2003): Amazon.com Recommendations:  Item-to-Item Collaborative Filtering,  IEEE Internet Computing.  \
+
+# 1.  Scenario Design analysis
+
+## a. Who are your target users
+The target users are anyone shopping online. Anyone who needs to order items that need to be shipped is a target user of Amazon. Amazon wants to be the go to site for online shipping purchases and will need a system that can accomodate a very large set of people.
+
+## b. What are their key goals?
+Amazons key goals when refering to their online shopping is to sell as many products as possible. It wants to suggest items that people will be more likely to buy. Not everyone wants the same thing so recommended items need to be tailored for specific users.
+
+## c. 
