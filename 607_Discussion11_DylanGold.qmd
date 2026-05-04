@@ -4,15 +4,27 @@ format: html
 editor: visual
 ---
 
-I analyzing the commercial recommender of Amazon. I shop using Amazon the most out of all online shopping. I was also curious about how they recommened items which I was able to get a better idea of through: \
-Greg Linden, Brent Smith, and Jeremy York (2003): Amazon.com Recommendations:  Item-to-Item Collaborative Filtering,  IEEE Internet Computing.  \
+I analyzing the commercial recommender of Amazon. I shop using Amazon the most out of all online shopping. I was also curious about how they recommened items which I was able to get a better idea of through:\
+Greg Linden, Brent Smith, and Jeremy York (2003): Amazon.com Recommendations: Item-to-Item Collaborative Filtering, IEEE Internet Computing.\
 
-# 1.  Scenario Design analysis
+# 1. Scenario Design analysis
 
 ## a. Who are your target users
-The target users are anyone shopping online. Anyone who needs to order items that need to be shipped is a target user of Amazon. Amazon wants to be the go to site for online shipping purchases and will need a system that can accomodate a very large set of people.
+
+The target users are anyone shopping online. Anyone who needs to order items that need to be shipped is a target user of Amazon. Amazon wants to be the go to site for online shipping purchases and will need a system that can accommodate a very large set of people.
 
 ## b. What are their key goals?
-Amazons key goals when refering to their online shopping is to sell as many products as possible. It wants to suggest items that people will be more likely to buy. Not everyone wants the same thing so recommended items need to be tailored for specific users.
 
-## c. 
+Amazons key goals when referring to their online shopping is to sell as many products as possible. It wants to suggest items that people will be more likely to buy. Not everyone wants the same thing so recommended items need to be tailored for specific users.
+
+## c. How can you help them accomplish those goals?
+
+Amazon get better sell products by recommending what people will be more likely to buy. By implementing some sort of recommendation system it can better show items that are more likely to tell. There are several collaborative recommendation systems that can be employed. For example, the one they likely mainly use already item to item based collaborative recommendation. By employing this system they can recommend items that are likely to be bought together or items that are better/similar to items the users already like. They could also employ other systems like user to user collaborative recommendation. By filtering based on similar users they can see how some pattern of items are associated with specific types of users.
+
+# 2. Reverse Engineer System.
+
+From both research and personal experience it seems that Amazon mainly employs a item to item collaborative recommendation system. We can see this in the article. By recommending items that are typically bought together they are able to sell more product in general. For example if a keyboard were to be bought it is likely that other computer accessories like a mouse, monitor etc will also be bought. I also have a personal anecdote that imply that a item to item system is being used. I recently bought a phone case, now many items adjacent to phone accessories are being recommended to me, such as a phone charger, protector screens and more. I would personally guess from my anecdote that they also use other methods in conjunction with item to item. Some items that are not being similar, but may be for similar users are also being recommended to me like clothing. This could also be a seasonal thing. There is probably a complex system that takes into account many factors but the item to item collaborative filtering seems like a large part of their system.
+
+# 3. Specific Recommendations
+
+One specific recommendation I could suggest for amazon is to add some sort of easy to interact with ignore button. There are some products that I don't see myself buying that could be used for other products on the screen. By allowing users to hit a drop down next to items with an option to say not interested would help Amazon create more space for items users would be more likely to buy. This does rely on the user actually providing input but it is a way that could improve their recommendations. This may already be a feature but for me it is not noticable on the homepage where many products are recommended. 
